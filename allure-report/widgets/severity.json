@@ -1,0 +1,1 @@
+[{"uid":"5d0e72a9d05cedb1","name":"GET users API","time":{"start":1775640533384,"stop":1775640534085,"duration":701},"status":"failed","severity":"normal"},{"uid":"9bb56d83eb0dede3","name":"User can login successfully","time":{"start":1775640533386,"stop":1775640535319,"duration":1933},"status":"passed","severity":"normal"}]
