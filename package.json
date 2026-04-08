@@ -5,7 +5,7 @@
     "test": "playwright test",
     "test:api": "playwright test tests/api",
     "test:web": "playwright test tests/web",
-    "test:perf": "node performance/k6-script.js",
+    "test:perf": "k6 run performance/k6-script.js",
     "allure:generate": "allure generate ./allure-results --clean -o ./allure-report",
     "allure:open": "allure open ./allure-report"
   },
